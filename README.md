@@ -57,3 +57,35 @@ For later edits, commit changes and push to main. Keep the case-study evidence r
 - Added 16 credentials and courses: six featured, ten in an expandable list. Course titles in Spanish are translated for the English portfolio.
 - Added LinkedIn links in the shared navigation and contact section. Individual credential verification links were not provided; the section links to the LinkedIn profile instead.
 - To update an existing v1.0.0 checkout, replace index.html, eng-001.html, eng-002.html, styles.css and README.md. All media and JavaScript remain unchanged.
+
+
+## v1.2.0 — SEO and social sharing
+
+This update adds page-specific titles, descriptions, canonical URLs, Open Graph and X card metadata, profile structured data, favicon, sitemap and robots.txt. Page bodies, styles, JavaScript and original evidence remain unchanged. The archive contains only updated/new files; merge it into the existing v1.1.0 project. Do not delete the existing assets directory.
+
+### Deployment
+
+Preview locally, then inspect the changes:
+
+```bash
+git status
+git diff
+git add index.html eng-001.html eng-002.html README.md favicon.ico robots.txt sitemap.xml assets/favicon.png assets/og-portfolio.jpg assets/og-eng-001.jpg assets/og-eng-002.jpg
+git commit -m "feat: add portfolio SEO and social sharing metadata"
+git push
+```
+
+After GitHub Pages publishes, open these URLs:
+- https://eduardoleon12c.github.io/robots.txt
+- https://eduardoleon12c.github.io/sitemap.xml
+- https://eduardoleon12c.github.io/assets/og-portfolio.jpg
+
+### Search Console
+
+1. Open https://search.google.com/search-console/ and add a URL-prefix property for https://eduardoleon12c.github.io/.
+2. Select HTML file verification and download the exact file provided by Google. Place it in the repository root, commit and push. Wait for deployment; then click Verify. Keep the verification file.
+3. Under Sitemaps, submit sitemap.xml. Use URL inspection to request indexing for each of the three pages if desired. Submission does not guarantee inclusion or ranking.
+
+### Social preview and quality checks
+
+Use https://www.linkedin.com/post-inspector/ to refresh and check each page's preview. Run Chrome DevTools > Lighthouse on the home page and each case study, with Mobile and Desktop profiles. Record the results before further changes. No Lighthouse score or index status is claimed here.
