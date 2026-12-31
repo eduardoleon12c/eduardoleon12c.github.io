@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img">
+<title>SYSTEM ARCHITECTURE</title>
+<rect width="920" height="380" rx="12" fill="#101820"/>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#91A9B5" opacity=".08"/></pattern></defs><rect width="920" height="380" fill="url(#grid)"/>
+<text x="40" y="40" fill="#D68B52" font-family="monospace" font-size="18">ENG-001 / SYSTEM ARCHITECTURE</text>
+<path d="M260 130H305.0V100H350" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<path d="M260 130H305.0V260H350" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<path d="M570 100H615.0V100H660" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<path d="M570 260H615.0V260H660" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<path d="M570 100H615.0V260H660" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<g><rect x="40" y="100" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="150" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">React dashboard</text><text x="150" y="144" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">NOC interface</text></g>
+<g><rect x="350" y="70" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="460" y="95" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">Python / Flask</text><text x="460" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Monitoring service</text></g>
+<g><rect x="350" y="230" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="460" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">Node.js</text><text x="460" y="274" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Administrative API</text></g>
+<g><rect x="660" y="70" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="770" y="95" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">PostgreSQL</text><text x="770" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Alerts / telemetry</text></g>
+<g><rect x="660" y="230" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="770" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">Firestore</text><text x="770" y="274" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Administrative records</text></g>
+<text x="40" y="350" fill="#91A9B5" font-family="monospace" font-size="13">Logical reconstruction · Not a complete deployment diagram</text></svg>

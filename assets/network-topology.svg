@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img">
+<title>NETWORK TOPOLOGY</title>
+<rect width="920" height="380" rx="12" fill="#101820"/>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#91A9B5" opacity=".08"/></pattern></defs><rect width="920" height="380" fill="url(#grid)"/>
+<text x="40" y="40" fill="#D68B52" font-family="monospace" font-size="18">ENG-001 / NETWORK TOPOLOGY</text>
+<path d="M260 130H305.0V190H350" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<path d="M260 250H305.0V190H350" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<path d="M570 190H615.0V130H660" stroke="#91A9B5" stroke-width="2" fill="none"/>
+<g><rect x="40" y="100" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="150" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">Site A</text><text x="150" y="144" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Monitoring LAN</text></g>
+<g><rect x="40" y="220" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="150" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">Site B</text><text x="150" y="264" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Monitoring LAN</text></g>
+<g><rect x="350" y="160" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="460" y="185" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">VPN hub</text><text x="460" y="204" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Cloud connectivity</text></g>
+<g><rect x="660" y="100" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="770" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">Monitoring API</text><text x="770" y="144" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">SNMP acquisition</text></g>
+<g><rect x="660" y="220" width="220" height="60" rx="6" fill="#1C2933" stroke="#91A9B5"/><text x="770" y="245" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#E9E6DC">MQTT broker</text><text x="770" y="264" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#91A9B5">Device messages</text></g>
+<text x="40" y="350" fill="#91A9B5" font-family="monospace" font-size="13">Conceptual reconstruction · MQTT transport path not shown</text></svg>

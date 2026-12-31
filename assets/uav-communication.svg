@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="525" viewBox="0 0 1100 525">
+<rect width="100%" height="100%" fill="#101820"/>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91A9B5" opacity=".08"/></pattern></defs><rect width="100%" height="100%" fill="url(#grid)"/>
+<text x="36" y="38" fill="#D68B52" font-family="monospace" font-size="15">ENG-002 / MISSION CONTROL</text>
+<text x="36" y="76" fill="#E9E6DC" font-family="sans-serif" font-size="30" font-weight="bold">Communication architecture</text>
+<text x="36" y="101" fill="#91A9B5" font-family="sans-serif" font-size="15">Parallel data paths — source and interview evidence</text>
+<text x="36" y="135" fill="#D68B52" font-family="monospace" font-size="13">TELEMETRY PATH</text>
+<rect x="36.0" y="146" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="201.33333333333334" y="172" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Pixhawk</text>
+<text x="201.33333333333334" y="195" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">MAVLink</text>
+<rect x="384.6666666666667" y="146" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="550.0" y="172" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">3DR air / ground</text>
+<text x="550.0" y="195" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">915 MHz</text>
+<rect x="733.3333333333334" y="146" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="898.6666666666667" y="172" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">pymavlink</text>
+<text x="898.6666666666667" y="195" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Serial COM5 / 57600</text>
+<text x="36" y="260" fill="#D68B52" font-family="monospace" font-size="13">VIDEO PATH</text>
+<rect x="36.0" y="271" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="201.33333333333334" y="297" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Camera / VTX</text>
+<text x="201.33333333333334" y="320" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">FPV</text>
+<rect x="384.6666666666667" y="271" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="550.0" y="297" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Ground receiver</text>
+<text x="550.0" y="320" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">5.8 GHz</text>
+<rect x="733.3333333333334" y="271" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="898.6666666666667" y="297" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">OpenCV</text>
+<text x="898.6666666666667" y="320" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">USB capture</text>
+<text x="36" y="385" fill="#D68B52" font-family="monospace" font-size="13">APPLICATION INTERFACES</text>
+<rect x="36.0" y="396" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="201.33333333333334" y="422" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Django Channels</text>
+<text x="201.33333333333334" y="445" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">JSON WebSocket</text>
+<rect x="384.6666666666667" y="396" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="550.0" y="422" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Flask</text>
+<text x="550.0" y="445" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">MJPEG / JPEG</text>
+<rect x="733.3333333333334" y="396" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="898.6666666666667" y="422" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">React</text>
+<text x="898.6666666666667" y="445" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Operator UI</text>
+<text x="36" y="508" fill="#91A9B5" font-family="monospace" font-size="12">Read each path left to right; telemetry is bidirectional. RF range not guaranteed.</text></svg>

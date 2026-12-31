@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#101820"/>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91A9B5" opacity=".08"/></pattern></defs><rect width="100%" height="100%" fill="url(#grid)"/>
+<text x="36" y="38" fill="#D68B52" font-family="monospace" font-size="15">ENG-002 / MISSION CONTROL</text>
+<text x="36" y="76" fill="#E9E6DC" font-family="sans-serif" font-size="30" font-weight="bold">System architecture</text>
+<text x="36" y="101" fill="#91A9B5" font-family="sans-serif" font-size="15">Functional layers — historical prototype</text>
+<text x="36" y="135" fill="#D68B52" font-family="monospace" font-size="13">AIRBORNE PLATFORM</text>
+<rect x="36.0" y="146" width="505.0" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="288.5" y="172" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Pixhawk 6C Pro</text>
+<text x="288.5" y="195" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Flight control / stored missions</text>
+<rect x="559.0" y="146" width="505.0" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="811.5" y="172" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">FPV camera</text>
+<text x="811.5" y="195" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Video acquisition</text>
+<text x="36" y="260" fill="#D68B52" font-family="monospace" font-size="13">INDEPENDENT RF LINKS</text>
+<rect x="36.0" y="271" width="505.0" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="288.5" y="297" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">915 MHz / 3DR</text>
+<text x="288.5" y="320" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Bidirectional MAVLink</text>
+<rect x="559.0" y="271" width="505.0" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="811.5" y="297" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">5.8 GHz / FPV</text>
+<text x="811.5" y="320" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Video to ground receiver</text>
+<text x="36" y="385" fill="#D68B52" font-family="monospace" font-size="13">GROUND SERVICES</text>
+<rect x="36.0" y="396" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="201.33333333333334" y="422" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Django</text>
+<text x="201.33333333333334" y="445" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Telemetry / missions / DB</text>
+<rect x="384.6666666666667" y="396" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="550.0" y="422" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Flask</text>
+<text x="550.0" y="445" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">USB capture / HTTP</text>
+<rect x="733.3333333333334" y="396" width="330.6666666666667" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="898.6666666666667" y="422" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">YOLOv11</text>
+<text x="898.6666666666667" y="445" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Collaborator inference</text>
+<text x="36" y="510" fill="#D68B52" font-family="monospace" font-size="13">OPERATOR AND EXTERNAL SERVICES</text>
+<rect x="36.0" y="521" width="505.0" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="288.5" y="547" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">React</text>
+<text x="288.5" y="570" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Monitoring / alerts</text>
+<rect x="559.0" y="521" width="505.0" height="70" rx="6" fill="#1C2933" stroke="#81B29A"/>
+<text x="811.5" y="547" text-anchor="middle" fill="#E9E6DC" font-family="sans-serif" font-size="17" font-weight="bold">Cloud dependencies</text>
+<text x="811.5" y="570" text-anchor="middle" fill="#91A9B5" font-family="sans-serif" font-size="13">Auth / media / maps</text>
+<text x="36" y="633" fill="#91A9B5" font-family="monospace" font-size="12">Reconstructed layer map; not a wiring diagram or verified deployment topology.</text></svg>
