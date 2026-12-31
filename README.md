@@ -89,3 +89,18 @@ After GitHub Pages publishes, open these URLs:
 ### Social preview and quality checks
 
 Use https://www.linkedin.com/post-inspector/ to refresh and check each page's preview. Run Chrome DevTools > Lighthouse on the home page and each case study, with Mobile and Desktop profiles. Record the results before further changes. No Lighthouse score or index status is claimed here.
+
+
+## v1.2.1 — responsive image optimization
+
+Home page only: adds 400w, 640w, 960w and 1280w WebP derivatives for the ground station and flight controller photographs. The browser chooses candidates according to the responsive layout and pixel density. The existing originals remain available for wide/high-density displays and the case studies. No styling, navigation, metadata, video, Search Console verification file or GitHub Pages configuration was changed.
+
+Merge this update into the existing v1.2.0 repository. Do not remove the previous assets or Google verification file. Check the home page on a mobile and desktop viewport before committing.
+
+```bash
+git add index.html README.md assets/ground-station-*.webp assets/flight-controller-*.webp
+git commit -m "perf: serve responsive portfolio images"
+git push
+```
+
+Retest Lighthouse using a clean browser environment; previous traces showed an externally injected Kaspersky script, not a site dependency. Use PageSpeed Insights for an independent remote test rather than disabling security protection. Cache TTL is managed by GitHub Pages; this patch does not attempt to override it. The final Lighthouse score and resource savings depend on browser selection, display density and network conditions.
